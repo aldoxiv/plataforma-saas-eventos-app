@@ -1,0 +1,6 @@
+{
+  "name": "Mega Eventos - Casamento Elegante",
+  "description": "Plataforma digital para gestão e experiência de eventos da Mega Eventos: foco mobile-first, 5 modelos visuais, contagem regressiva, checklist, aprovação de decoração, playlist, convite digital, RSVP, buffet, WhatsApp VIP e canal de vídeos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

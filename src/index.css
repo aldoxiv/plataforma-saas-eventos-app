@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'Cormorant Garamond', serif;
+}
+
+:root {
+  --theme-primary: #2C2A29;
+  --theme-accent: #D4AF37;
+  --theme-secondary: #B89151;
+  --theme-bg: #FDFBF7;
+  --theme-surface: #FAF7F2;
+  --theme-border: #E8DFD1;
+  --theme-text-primary: #1A1A1A;
+  --theme-text-secondary: #6B655D;
+  --theme-badge-bg: #F3ECDF;
+  --theme-badge-text: #7E5A33;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--theme-bg, #FDFBF7);
+  color: var(--theme-text-primary, #2C2A29);
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.font-serif-luxury {
+  font-family: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+}
+
+.font-sans-clean {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom scrollbars for clean luxury feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--theme-surface, #F4EFE6);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--theme-secondary, #D8CCA8);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--theme-accent, #C4B184);
+}
+

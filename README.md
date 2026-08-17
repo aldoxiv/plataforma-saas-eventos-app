@@ -1,15 +1,15 @@
-# 🌟 Mega Eventos — Portal de Experiência do Cliente & Gestão de Eventos
+# 🌟 Plataforma SaaS — Portal de Experiência do Cliente & Gestão de Eventos
 
 > **🔗 Link do Protótipo em Produção / Live Preview:**  
-> `[COLE SEU LINK PÚBLICO DO PROTÓTIPO AQUI]`
+> https://plataforma-saas-eventos.ai.studio/
 
 ---
 
 ## 📌 1. Visão Geral & Descrição do Projeto
 
-O **Mega Eventos Portal** é uma plataforma digital completa (*Web App / PWA Mobile-First*) projetada para transformar o relacionamento com clientes e convidados desde a assinatura do contrato até a fase pós-festa. 
+A **Plataforma SaaS de Eventos** é uma solução digital completa (*Web App / PWA Mobile-First*) projetada para transformar o relacionamento com clientes e convidados desde a assinatura do contrato até a fase pós-festa no segmento de eventos sociais e corporativos.
 
-Desenvolvido com metodologia de **engenharia ágil acelerada por Inteligência Artificial no Google AI Studio**, o portal equilibra um design emocional, moderno e sofisticado com ferramentas operacionais de alta precisão para anfitriões, convidados e cerimonialistas.
+Desenvolvido com metodologia de **engenharia ágil acelerada por Inteligência Artificial no Google AI Studio**, o portal equilibra um design emocional, moderno e sofisticado com ferramentas operacionais de alta precisão para anfitriões, convidados, cerimonialistas e produtoras de eventos (B2B SaaS).
 
 ---
 
@@ -22,7 +22,7 @@ Desenvolvido com metodologia de **engenharia ágil acelerada por Inteligência A
 - **Detalhamento Operacional**: Informações transparentes sobre o cardápio gastronômico de 5 tempos, espaço kids com monitores e atrações contratadas.
 - **Ferramenta de Convite Digital**: Gerador de links criptografados com compartilhamento direto via WhatsApp.
 - **Catálogo de Serviços Adicionais (Upgrades)**: Solicitação em 1 clique de itens exclusivos (*Iluminação cênica, Bar molecular, Totem fotográfico, Robô de LED*).
-- **Canal de Atendimento VIP**: Botão direto de WhatsApp com a assessoria da Mega Eventos.
+- **Canal de Atendimento VIP**: Botão direto de WhatsApp integrado com a equipe de assessoria e cerimonial.
 
 ### 💌 Área de Mídia & RSVP (Experiência dos Convidados)
 - **Formulário de Confirmação de Presença (RSVP)**: Contagem de adultos e crianças, seleção de restrições alimentares e envio de mensagens de carinho.
@@ -43,7 +43,7 @@ Desenvolvido com metodologia de **engenharia ágil acelerada por Inteligência A
 - **Dossiê / Relatório Executivo para Impressão**: Geração instantânea de relatório consolidado em PDF/Print com métricas de RSVP e checklist.
 
 ### 🏛️ Aba Institucional "Sobre o Portal (About)"
-- Matriz completa com as 14 funcionalidades oficiais do documento de escopo da Mega Eventos.
+- Matriz completa com as 14 funcionalidades do escopo operacional de gestão e experiência.
 - Especificação da arquitetura técnica, modelo de MVP em 3 fases e plano de transformação do portal em **Arquivo Digital de Lembranças** pós-evento.
 
 ---
@@ -70,8 +70,7 @@ Desenvolvido com metodologia de **engenharia ágil acelerada por Inteligência A
 
 1. **Clone o repositório:**
    ```bash
-   git clone https://github.com/seu-usuario/mega-eventos-portal.git
-   cd mega-eventos-portal
+   git clone https://github.com
    ```
 
 2. **Instale as dependências:**
@@ -101,4 +100,4 @@ Desenvolvido com metodologia de **engenharia ágil acelerada por Inteligência A
 
 ## 📄 Licença
 
-Este projeto foi desenvolvido sob medida para a **Mega Eventos**. Todos os direitos reservados.
+Software proprietário sob arquitetura B2B SaaS. Todos os direitos reservados.

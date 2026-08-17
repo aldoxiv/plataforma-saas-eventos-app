@@ -8,6 +8,21 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+      // Tratamento para evitar que extensões injetadas do navegador (MetaMask, Coinbase Wallet, etc.) causem exceções não capturadas
+      window.addEventListener('error', function(event) {
+        if (event.message && (event.message.includes('ethereum') || event.message.includes('Cannot redefine property'))) {
+          event.stopImmediatePropagation();
+          event.preventDefault();
+        }
+      }, true);
+      window.addEventListener('unhandledrejection', function(event) {
+        if (event.reason && String(event.reason).includes('ethereum')) {
+          event.stopImmediatePropagation();
+          event.preventDefault();
+        }
+      }, true);
+    </script>
   </head>
   <body class="bg-[#FDFBF7] text-[#2C2A29] antialiased selection:bg-[#E8DFC8] selection:text-[#1A1A1A]">
     <div id="root"></div>
